@@ -1,0 +1,55 @@
+{
+  "model": {
+    "n_masses": 6,
+    "masses": [
+      0.8,
+      1.2,
+      1.5,
+      0.9,
+      1.1,
+      1.4
+    ],
+    "spring_constants": [
+      2.2,
+      1.4,
+      2.8,
+      1.7,
+      2.0
+    ],
+    "boundary": "fixed",
+    "k_left": 1.6,
+    "k_right": 2.4
+  },
+  "method": "verlet",
+  "eigen_method": "dense",
+  "n_masses": 6,
+  "n_steps": 5000,
+  "n_samples": 5001,
+  "t_end_s": 25.0,
+  "dt_s": 0.005,
+  "requested_dt_s": 0.005,
+  "initial_mode": null,
+  "amplitude_m": 0.0,
+  "eigenfrequencies_rad_s": [
+    0.5714322420987926,
+    1.1565995314766542,
+    1.5074901407121706,
+    2.1253053130227793,
+    2.508068374088647,
+    2.7041412788463024
+  ],
+  "eigenfrequencies_hz": [
+    0.0909462659721075,
+    0.18407853261227972,
+    0.2399245075566388,
+    0.33825284614704326,
+    0.3991714793486611,
+    0.4303774513472284
+  ],
+  "max_eigen_residual": 6.280470107188934e-16,
+  "initial_energy_J": 0.0086014830407273,
+  "final_energy_J": 0.008601237972283167,
+  "max_relative_energy_deviation": 3.771414031994291e-05,
+  "relative_energy_drift": -2.849141746522952e-05,
+  "min_dominant_modal_energy_fraction": 0.610173928421103
+}

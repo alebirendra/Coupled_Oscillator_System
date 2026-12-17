@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coupled-oscillators"
+version = "1.0.0"
+description = "Normal modes, eigenfrequencies, and dynamics of coupled oscillator chains"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Coupled Oscillator System contributors" }]
+keywords = ["physics", "classical mechanics", "normal modes", "eigenvalues", "oscillators"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.13",
+  "sympy>=1.12",
+  "matplotlib>=3.8",
+  "pandas>=2.0",
+  "plotly>=5.20",
+]
+
+[project.optional-dependencies]
+notebooks = ["nbformat>=5.9", "nbclient>=0.10", "ipykernel>=6.0"]
+app = ["streamlit>=1.35"]
+dev = ["pytest>=8.0", "nbformat>=5.9", "nbclient>=0.10", "ipykernel>=6.0", "streamlit>=1.35"]
+
+[project.scripts]
+coupled-oscillators = "coupled_oscillators.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+coupled_oscillators = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::RuntimeWarning"]

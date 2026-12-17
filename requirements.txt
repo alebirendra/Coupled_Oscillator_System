@@ -1,0 +1,16 @@
+# Core computational and visualization stack
+numpy>=2.0
+scipy>=1.13
+sympy>=1.12
+matplotlib>=3.8
+pandas>=2.0
+plotly>=5.20
+
+# Testing
+pytest>=8.0
+
+# Notebook execution and interactive application
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.0
+streamlit>=1.35

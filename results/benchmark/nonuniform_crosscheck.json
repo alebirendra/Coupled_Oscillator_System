@@ -1,0 +1,11 @@
+{
+  "n_masses": 8,
+  "seed": 7,
+  "boundary": "fixed",
+  "statement": "Cross-method check only: dense LAPACK and cyclic Jacobi agree on a disordered chain with no closed-form reference.",
+  "max_rel_eigenvalue_difference": 1.6862856145545257e-14,
+  "max_residual_dense": 6.891398809760578e-16,
+  "max_residual_jacobi": 1.4710230789163812e-16,
+  "orthogonality_error_dense": 6.367212344881671e-15,
+  "orthogonality_error_jacobi": 4.012681670160927e-15
+}

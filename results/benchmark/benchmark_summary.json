@@ -1,0 +1,180 @@
+{
+  "generated_utc": "2026-12-17T05:12:51+00:00",
+  "package_version": "1.0.0",
+  "analytical_eigenbenchmark": {
+    "rows": 36,
+    "max_rel_frequency_error": 1.4459773243678713e-14,
+    "max_residual": 6.471467431418452e-14,
+    "max_orthogonality_error": 1.1162906391284066e-14,
+    "max_elapsed_ms": 8.739792999222118
+  },
+  "reference_database": {
+    "rows": 32,
+    "all_passed": true,
+    "max_rel_frequency_error": 8.579144739409624e-15
+  },
+  "nonuniform_crosscheck": {
+    "n_masses": 8,
+    "seed": 7,
+    "boundary": "fixed",
+    "statement": "Cross-method check only: dense LAPACK and cyclic Jacobi agree on a disordered chain with no closed-form reference.",
+    "max_rel_eigenvalue_difference": 1.6862856145545257e-14,
+    "max_residual_dense": 6.891398809760578e-16,
+    "max_residual_jacobi": 1.4710230789163812e-16,
+    "orthogonality_error_dense": 6.367212344881671e-15,
+    "orthogonality_error_jacobi": 4.012681670160927e-15
+  },
+  "convergence": {
+    "verlet_observed_order": 2.000025299617234,
+    "rk4_observed_order": 4.000695428777633,
+    "verlet_finest_error_m": 4.355024820282272e-08,
+    "rk4_finest_error_m": 8.393979955556574e-14
+  },
+  "resonance": {
+    "n_masses": 5,
+    "damping_per_s": 0.05,
+    "peak_frequency_rad_s": 0.9920319297022865,
+    "peak_amplitude_m": 2.6237909359898626
+  },
+  "disorder": [
+    {
+      "disorder_strength": 0.0,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.08823529411764702,
+      "std_ipr_all": 0.0,
+      "mean_ipr_low_modes": 0.08823529411764704,
+      "mean_ipr_high_modes": 0.08823529411764704,
+      "std_ipr_high_modes": 0.0,
+      "max_ipr_high_modes": 0.08823529411764713
+    },
+    {
+      "disorder_strength": 0.05,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.09470346270722559,
+      "std_ipr_all": 0.0037791665220011563,
+      "mean_ipr_low_modes": 0.08861074872146091,
+      "mean_ipr_high_modes": 0.10079617669299026,
+      "std_ipr_high_modes": 0.007563267844191751,
+      "max_ipr_high_modes": 0.21406341362072215
+    },
+    {
+      "disorder_strength": 0.1,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.10566891692708583,
+      "std_ipr_all": 0.0076980716889594345,
+      "mean_ipr_low_modes": 0.0899296762984655,
+      "mean_ipr_high_modes": 0.12140815755570615,
+      "std_ipr_high_modes": 0.015347655482979639,
+      "max_ipr_high_modes": 0.3284658924180294
+    },
+    {
+      "disorder_strength": 0.2,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.13335626263845168,
+      "std_ipr_all": 0.012252289032733035,
+      "mean_ipr_low_modes": 0.09612859975678707,
+      "mean_ipr_high_modes": 0.1705839255201163,
+      "std_ipr_high_modes": 0.023482932277388194,
+      "max_ipr_high_modes": 0.41043801055131246
+    },
+    {
+      "disorder_strength": 0.4,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.18427188443215076,
+      "std_ipr_all": 0.021611212722442107,
+      "mean_ipr_low_modes": 0.11528119089033653,
+      "mean_ipr_high_modes": 0.25326257797396495,
+      "std_ipr_high_modes": 0.035542468380589644,
+      "max_ipr_high_modes": 0.4860537019873222
+    },
+    {
+      "disorder_strength": 0.6,
+      "n_realizations": 40,
+      "n_masses": 16,
+      "mean_ipr_all": 0.23678601440355465,
+      "std_ipr_all": 0.03229406124859137,
+      "mean_ipr_low_modes": 0.14786629196948992,
+      "mean_ipr_high_modes": 0.32570573683761933,
+      "std_ipr_high_modes": 0.04811113882335002,
+      "max_ipr_high_modes": 0.651817861659924
+    }
+  ],
+  "size_sweep": {
+    "last_row": {
+      "n_masses": 24.0,
+      "lowest_frequency_rad_s": 0.12558103905863788,
+      "highest_frequency_rad_s": 1.9960534568565431,
+      "bandwidth_rad_s": 1.8704724177979053,
+      "max_rel_frequency_error": 8.862791632637494e-14
+    },
+    "max_rel_frequency_error": 8.862791632637494e-14
+  },
+  "benchmark_simulation": {
+    "model": {
+      "n_masses": 8,
+      "masses": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "spring_constants": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "boundary": "fixed",
+      "k_left": 1.0,
+      "k_right": 1.0
+    },
+    "method": "verlet",
+    "eigen_method": "dense",
+    "n_masses": 8,
+    "n_steps": 400,
+    "n_samples": 401,
+    "t_end_s": 4.0,
+    "dt_s": 0.01,
+    "requested_dt_s": 0.01,
+    "initial_mode": 1,
+    "amplitude_m": 0.1,
+    "eigenfrequencies_rad_s": [
+      0.34729635533386505,
+      0.6840402866513409,
+      1.0000000000000002,
+      1.2855752193730785,
+      1.5320888862379562,
+      1.7320508075688774,
+      1.8793852415718169,
+      1.969615506024416
+    ],
+    "eigenfrequencies_hz": [
+      0.05527393166918396,
+      0.10886839289455794,
+      0.15915494309189537,
+      0.20460565087967317,
+      0.24383951950092725,
+      0.27566444771089604,
+      0.2991134511701105,
+      0.3134740437742306
+    ],
+    "max_eigen_residual": 8.555303858968658e-16,
+    "initial_energy_J": 0.0006030737921409162,
+    "final_energy_J": 0.0006030720329723361,
+    "max_relative_energy_deviation": 2.9170038609633007e-06,
+    "relative_energy_drift": -2.9170038609633007e-06,
+    "min_dominant_modal_energy_fraction": 1.0
+  }
+}

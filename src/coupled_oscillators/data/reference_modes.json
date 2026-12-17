@@ -1,0 +1,227 @@
+{
+  "description": "Analytical eigenfrequencies of uniform one-dimensional coupled oscillator chains, evaluated from closed-form dispersion relations.",
+  "formula": {
+    "fixed": "omega_n = 2*sqrt(k/m)*sin(n*pi/(2*(N+1))), n=1..N",
+    "free": "omega_n = 2*sqrt(k/m)*sin(n*pi/(2*N)), n=0..N-1",
+    "periodic": "omega_n = 2*sqrt(k/m)*abs(sin(pi*n/N)), n=0..N-1, sorted ascending"
+  },
+  "units": "rad/s (angular frequency); masses in kg; spring constants in N/m",
+  "method": "SymPy symbolic expression evaluated with evalf(50), then rounded to IEEE-754 double precision. No numerical eigensolver is used.",
+  "sympy_version": "1.14.0",
+  "generated_by": "scripts/generate_reference_data.py",
+  "cases": [
+    {
+      "name": "uniform_fixed_N3_m1_k1",
+      "n_masses": 3,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        0.7653668647301796,
+        1.4142135623730951,
+        1.8477590650225735
+      ]
+    },
+    {
+      "name": "uniform_free_N3_m1_k1",
+      "n_masses": 3,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "free",
+      "frequencies_rad_s": [
+        0.0,
+        1.0,
+        1.7320508075688772
+      ]
+    },
+    {
+      "name": "uniform_periodic_N3_m1_k1",
+      "n_masses": 3,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "periodic",
+      "frequencies_rad_s": [
+        0.0,
+        1.7320508075688772,
+        1.7320508075688772
+      ]
+    },
+    {
+      "name": "uniform_fixed_N4_m1_k1",
+      "n_masses": 4,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        0.6180339887498949,
+        1.1755705045849463,
+        1.618033988749895,
+        1.902113032590307
+      ]
+    },
+    {
+      "name": "uniform_free_N4_m1_k1",
+      "n_masses": 4,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "free",
+      "frequencies_rad_s": [
+        0.0,
+        0.7653668647301796,
+        1.4142135623730951,
+        1.8477590650225735
+      ]
+    },
+    {
+      "name": "uniform_periodic_N4_m1_k1",
+      "n_masses": 4,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "periodic",
+      "frequencies_rad_s": [
+        0.0,
+        1.4142135623730951,
+        1.4142135623730951,
+        2.0
+      ]
+    },
+    {
+      "name": "uniform_fixed_N5_m1_k1",
+      "n_masses": 5,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        0.5176380902050415,
+        1.0,
+        1.4142135623730951,
+        1.7320508075688772,
+        1.9318516525781366
+      ]
+    },
+    {
+      "name": "uniform_free_N5_m1_k1",
+      "n_masses": 5,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "free",
+      "frequencies_rad_s": [
+        0.0,
+        0.6180339887498949,
+        1.1755705045849463,
+        1.618033988749895,
+        1.902113032590307
+      ]
+    },
+    {
+      "name": "uniform_periodic_N5_m1_k1",
+      "n_masses": 5,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "periodic",
+      "frequencies_rad_s": [
+        0.0,
+        1.1755705045849463,
+        1.1755705045849463,
+        1.902113032590307,
+        1.902113032590307
+      ]
+    },
+    {
+      "name": "uniform_fixed_N6_m1_k1",
+      "n_masses": 6,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        0.4450418679126288,
+        0.8677674782351162,
+        1.246979603717467,
+        1.5636629649360596,
+        1.8019377358048383,
+        1.9498558243636472
+      ]
+    },
+    {
+      "name": "uniform_free_N6_m1_k1",
+      "n_masses": 6,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "free",
+      "frequencies_rad_s": [
+        0.0,
+        0.5176380902050415,
+        1.0,
+        1.4142135623730951,
+        1.7320508075688772,
+        1.9318516525781366
+      ]
+    },
+    {
+      "name": "uniform_periodic_N6_m1_k1",
+      "n_masses": 6,
+      "mass_kg": 1.0,
+      "spring_constant_N_m": 1.0,
+      "boundary": "periodic",
+      "frequencies_rad_s": [
+        0.0,
+        1.0,
+        1.0,
+        1.7320508075688772,
+        1.7320508075688772,
+        2.0
+      ]
+    },
+    {
+      "name": "uniform_fixed_N5_m2.5_k4",
+      "n_masses": 5,
+      "mass_kg": 2.5,
+      "spring_constant_N_m": 4.0,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        0.6547661474830508,
+        1.2649110640673518,
+        1.7888543819998317,
+        2.1908902300206643,
+        2.4436205294828826
+      ]
+    },
+    {
+      "name": "uniform_free_N4_m0.8_k1.7",
+      "n_masses": 4,
+      "mass_kg": 0.8,
+      "spring_constant_N_m": 1.7,
+      "boundary": "free",
+      "frequencies_rad_s": [
+        0.0,
+        1.115704342537562,
+        2.0615528128088303,
+        2.6935485553527387
+      ]
+    },
+    {
+      "name": "uniform_periodic_N5_m1.3_k2.2",
+      "n_masses": 5,
+      "mass_kg": 1.3,
+      "spring_constant_N_m": 2.2,
+      "boundary": "periodic",
+      "frequencies_rad_s": [
+        0.0,
+        1.5292847057844827,
+        1.5292847057844827,
+        2.4744346324346758,
+        2.4744346324346758
+      ]
+    },
+    {
+      "name": "uniform_fixed_N1_m1.4_k2.6",
+      "n_masses": 1,
+      "mass_kg": 1.4,
+      "spring_constant_N_m": 2.6,
+      "boundary": "fixed",
+      "frequencies_rad_s": [
+        1.927248223318863
+      ]
+    }
+  ]
+}

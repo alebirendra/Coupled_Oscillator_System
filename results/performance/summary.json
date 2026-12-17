@@ -1,0 +1,144 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "pandas": "3.1.2"
+  },
+  "notes": [
+    "Median wall-clock times on the benchmark machine; absolute values are machine-dependent.",
+    "Jacobi is skipped for N > 64 because it is an O(N^3) per sweep cross-check, not a large-scale solver.",
+    "Eigenproblem timings exclude OscillatorChain construction and include only solve_eigenproblem."
+  ],
+  "rows": [
+    {
+      "task": "eigenproblem",
+      "method": "dense",
+      "n_masses": 8,
+      "n_steps": null,
+      "median_time_ms": 0.23328399947786238
+    },
+    {
+      "task": "eigenproblem",
+      "method": "jacobi",
+      "n_masses": 8,
+      "n_steps": null,
+      "median_time_ms": 5.87688799987518
+    },
+    {
+      "task": "eigenproblem",
+      "method": "dense",
+      "n_masses": 16,
+      "n_steps": null,
+      "median_time_ms": 0.3193790007571806
+    },
+    {
+      "task": "eigenproblem",
+      "method": "jacobi",
+      "n_masses": 16,
+      "n_steps": null,
+      "median_time_ms": 45.23369699927571
+    },
+    {
+      "task": "eigenproblem",
+      "method": "dense",
+      "n_masses": 32,
+      "n_steps": null,
+      "median_time_ms": 0.4595039999912842
+    },
+    {
+      "task": "eigenproblem",
+      "method": "jacobi",
+      "n_masses": 32,
+      "n_steps": null,
+      "median_time_ms": 343.086556000344
+    },
+    {
+      "task": "eigenproblem",
+      "method": "dense",
+      "n_masses": 64,
+      "n_steps": null,
+      "median_time_ms": 0.5060909998064744
+    },
+    {
+      "task": "eigenproblem",
+      "method": "jacobi",
+      "n_masses": 64,
+      "n_steps": null,
+      "median_time_ms": 2169.0163400007805
+    },
+    {
+      "task": "eigenproblem",
+      "method": "dense",
+      "n_masses": 128,
+      "n_steps": null,
+      "median_time_ms": 14.36295700023038
+    },
+    {
+      "task": "integration",
+      "method": "verlet",
+      "n_masses": 16,
+      "n_steps": 1000,
+      "median_time_ms": 15.74849799999356
+    },
+    {
+      "task": "integration",
+      "method": "verlet",
+      "n_masses": 16,
+      "n_steps": 10000,
+      "median_time_ms": 88.80878899981326
+    },
+    {
+      "task": "integration",
+      "method": "verlet",
+      "n_masses": 16,
+      "n_steps": 100000,
+      "median_time_ms": 1238.1494240007669
+    },
+    {
+      "task": "integration",
+      "method": "rk4",
+      "n_masses": 16,
+      "n_steps": 1000,
+      "median_time_ms": 57.747513000322215
+    },
+    {
+      "task": "integration",
+      "method": "rk4",
+      "n_masses": 16,
+      "n_steps": 10000,
+      "median_time_ms": 448.6653659996591
+    },
+    {
+      "task": "integration",
+      "method": "rk4",
+      "n_masses": 16,
+      "n_steps": 100000,
+      "median_time_ms": 4981.811658999504
+    },
+    {
+      "task": "integration",
+      "method": "exact",
+      "n_masses": 16,
+      "n_steps": 1000,
+      "median_time_ms": 2.1241300000838237
+    },
+    {
+      "task": "integration",
+      "method": "exact",
+      "n_masses": 16,
+      "n_steps": 10000,
+      "median_time_ms": 16.398896999817225
+    },
+    {
+      "task": "integration",
+      "method": "exact",
+      "n_masses": 16,
+      "n_steps": 100000,
+      "median_time_ms": 300.10872000002564
+    }
+  ]
+}
